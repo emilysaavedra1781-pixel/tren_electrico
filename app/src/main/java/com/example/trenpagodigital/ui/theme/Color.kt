@@ -2,10 +2,17 @@ package com.example.trenpagodigital.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Paleta TrenPago Digital — Tren Eléctrico Línea 1
+val VerdePrimario    = Color(0xFF1B6B2F)
+val VerdeHover       = Color(0xFF2E9E4F)
+val VerdeClaro       = Color(0xFFD6F0DC)
+val VerdeOscuro      = Color(0xFF1C2B20)
+val FondoApp         = Color(0xFFF5F9F6)
+val Blanco           = Color(0xFFFFFFFF)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// Semánticos (para errores, alertas, éxito)
+val Error            = Color(0xFFD32F2F)
+val Exito            = Color(0xFF2E9E4F)
+val Advertencia      = Color(0xFFF9A825)
+val TextoSecundario  = Color(0xFF5F7363)
+val Borde            = Color(0xFFBDD5C2)

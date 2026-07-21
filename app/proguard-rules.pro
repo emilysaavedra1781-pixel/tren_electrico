@@ -5,17 +5,18 @@
 # For more details, see
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# Keep models used by Supabase and Kotlinx Serialization
+-keep class com.example.trenpagodigital.domain.model.** { *; }
+-keepattributes *Annotation*, EnclosingMethod, Signature
+-keepnames class kotlinx.serialization.internal.EnumSerializer
 
-# Uncomment this to preserve the line number information for
-# debugging stack traces.
-#-keepattributes SourceFile,LineNumberTable
+# Keep Room entities and DAOs
+-keep class com.example.trenpagodigital.data.local.** { *; }
+-keep class androidx.room.RoomDatabase { *; }
+-keep class * extends androidx.room.RoomDatabase
+-keep class * extends androidx.room.Entity
+-keep class * extends androidx.room.Dao
 
-# If you keep the line number information, uncomment this to
-# hide the original source file name.
-#-renamesourcefileattribute SourceFile
+# Supabase-kt and Ktor
+-keep class io.github.jan.supabase.** { *; }
+-keep class io.ktor.** { *; }

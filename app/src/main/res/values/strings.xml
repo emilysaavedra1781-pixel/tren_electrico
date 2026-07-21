@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">TrenPagoDigital</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="email_label">Correo Electrónico</string>
+    <string name="password_label">Contraseña</string>
+    <string name="forgot_password_link">¿Olvidaste tu contraseña?</string>
+    <string name="login_button">Ingresar</string>
+    <string name="register_link">¿No tienes cuenta? Regístrate</string>
+    <string name="biometric_button">Biometría</string>
+    <string name="home_title">Mi Billetera</string>
+    <string name="refresh_button">Refrescar</string>
+    <string name="logout_button">Cerrar Sesión</string>
+    <string name="add_card_fab">Vincular Tarjeta</string>
+    <string name="welcome_message">Bienvenido, %s</string>
+    <string name="last_sync_label">Última sincronización: %s</string>
+    <string name="no_cards_message">No tienes tarjetas vinculadas</string>
+    <string name="faq_title">FAQ</string>
+    <string name="stations_title">Estaciones</string>
+    <string name="help_title">Ayuda</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="profile_title">Mi Perfil</string>
 </resources>
